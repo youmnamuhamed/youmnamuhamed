@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi, I'm Youmna 👋
 
-<!--
-**youmnamuhamed/youmnamuhamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Front-End Developer specializing in building responsive and interactive web applications  
+🚀 Currently working with Next.js and improving my skills in modern web technologies  
+📌 Open to Front-End Internship Opportunities
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+### 🎨 Front-End
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- TypeScript
+- React.js
+- Next.js
+- Redux (State Management)
+
+### 🎯 Styling
+- Bootstrap
+- Tailwind CSS
+
+### 🧰 Tools & Platforms
+- Git & GitHub
+- VS Code
+- Vercel
+
+
+---
+
+## 📌 Projects
+
+
+
+---
+
+## 📈 GitHub Stats
+![Youmna's GitHub stats](https://github-readme-stats.vercel.app/api?username=youmnamuhamed&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=youmnamuhamed&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Contact Me
+- LinkedIn: https://linkedin.com/in/youmna-muhammed-34902b351  
+- Email: youmnamuhammed21@gmail.com
+
+---
+
+✨ Always learning, building, and improving
